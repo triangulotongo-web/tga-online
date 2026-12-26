@@ -98,6 +98,15 @@ figcaption b{display:block;color:var(--blanco);font:400 23px/1.25 var(--juego)}
 .par.girado img{order:2}
 .par p{margin-top:14px}
 .tono{background:var(--noche2)}
+.par p+p{margin-top:12px}
+.primero{margin-top:36px}
+.suelto{margin-top:clamp(44px,6vw,72px)}
+.par h3{font-size:clamp(23px,2.4vw,30px)}
+.acero>img{object-position:50% 60%}
+.meses{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
+.meses li{padding:14px 0;border-top:1px solid var(--linea)}
+.meses span,.meses i{display:block;color:var(--gris);font-style:normal;font-size:16px}
+.meses b{display:block;font:600 20px/1.25 var(--marca)}
 
 /* Páginas de texto */
 .hoja{max-width:820px}
@@ -127,6 +136,8 @@ details p+p{margin-top:-6px}
   .cartel{min-height:min(88vh,680px)}
   .estudio,.lanzamientos li,.historia,.par,.par.girado{grid-template-columns:minmax(0,1fr)}
   .par.girado img{order:0}
+  .meses{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .acero>img{object-position:14% 60%}
   .estudio img{max-width:300px}
   .lugares figure,.lugares figure:nth-child(-n+2){grid-column:1/-1}
   .lugares .ancho img{aspect-ratio:16/9}
