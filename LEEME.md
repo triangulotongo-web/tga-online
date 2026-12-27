@@ -6,6 +6,7 @@ HTML y CSS sin programas que instalar. Sin JavaScript, cookies ni nada de otras 
 - `juegos/<juego>/index.html`: una página por juego.
 - `soporte/`, `privacidad/`, `404.html`.
 - `estilo.css`: colores (arriba del todo) y diseño.
+- `video/`: el tráiler de cada juego (MP4, 1080p, menos de 30 MB). La página que lleve vídeo necesita `media-src 'self'` en su línea de `Content-Security-Policy`.
 - `img/`: cada captura en dos tamaños, `nombre.webp` (1600 × 900) y `nombre-800.webp` (800 × 450).
 
 ## Verla en este ordenador

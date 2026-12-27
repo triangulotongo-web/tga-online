@@ -108,6 +108,9 @@ figcaption b{display:block;color:var(--blanco);font:400 23px/1.25 var(--juego)}
 .meses span,.meses i{display:block;color:var(--gris);font-style:normal;font-size:16px}
 .meses b{display:block;font:600 20px/1.25 var(--marca)}
 
+.trailer{display:block;width:100%;height:auto;aspect-ratio:16/9;margin:24px 0 12px;background:#000}
+.tono .ficha{background:var(--noche)}
+
 /* Páginas de texto */
 .hoja{max-width:820px}
 .hoja h2{margin-top:56px;font-size:clamp(25px,3vw,32px)}

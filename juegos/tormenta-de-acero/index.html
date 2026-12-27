@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Tormenta de Acero · TGA Studios</title>
 <meta name="description" content="Combates de tanques de 1916 a la Guerra Fría, para Windows. Con modo Supervivencia, retos semanales y una operación histórica cada mes. En desarrollo.">
@@ -36,10 +36,19 @@
   <div class="dentro">
     <h1>Tormenta de Acero</h1>
     <p>Tanques, del Somme de 1916 a la Guerra Fría. En desarrollo para Windows.</p>
+    <div class="acciones"><a class="boton" href="#trailer">Ver el tráiler</a></div>
   </div>
   <svg class="arco" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true"><path class="suelo" d="M0 28C300 118 860 138 1440 34V130H0Z"/><path class="trazo" d="M0 12C300 112 860 134 1440 34C860 122 300 92 0 0Z"/></svg>
 </section>
-<section class="banda"><div class="dentro historia">
+<section class="banda" id="trailer"><div class="dentro">
+  <h2>Tráiler</h2>
+  <video class="trailer" controls preload="none" playsinline width="1920" height="1080" poster="/img/tormenta-trailer.webp" aria-label="Tráiler de Tormenta de Acero, 42 segundos, con música y sin voces">
+    <source src="/video/tormenta-de-acero.mp4" type="video/mp4">
+    <a href="/video/tormenta-de-acero.mp4">Descargar el tráiler</a>
+  </video>
+  <p class="gris">42 segundos con imágenes del juego. Lleva sonido.</p>
+</div></section>
+<section class="banda tono"><div class="dentro historia">
   <div>
     <p class="relato">Aquí los tanques no tienen barra de vida. Cada proyectil se mide contra el grosor y la inclinación de la plancha que toca: o entra, o rebota.</p>
     <p class="relato">Si entra, ves por dónde pasó y a quién alcanzó. Si rebota, toca buscarle el costado antes de que él encuentre el tuyo.</p>
@@ -59,7 +68,7 @@
     </dl>
   </div>
 </div></section>
-<section class="banda tono" id="supervivencia"><div class="dentro">
+<section class="banda" id="supervivencia"><div class="dentro">
   <h2>Nuevo: Supervivencia</h2>
   <div class="par primero">
     <img src="/img/tormenta-oleada.webp" srcset="/img/tormenta-oleada-800.webp 800w, /img/tormenta-oleada.webp 1600w" sizes="(max-width:760px) 90vw, 700px" width="1600" height="900" alt="Un T-34 dispara en la estepa junto a otros tanques aliados y un cañón antitanque; al fondo arden varios tanques enemigos de la oleada 10." loading="lazy">
@@ -70,7 +79,7 @@
     <div><h3>Un respiro para prepararte</h3><p>Entre oleadas el juego se para y gastas los suministros que has ganado: munición, reparaciones, mejoras, un cañón antitanque a tu lado, otro tanque que se una o uno de repuesto por si acaso.</p><p>Si lo ves negro, puedes retirarte y cobrar lo que llevas.</p></div>
   </div>
 </div></section>
-<section class="banda" id="eventos"><div class="dentro">
+<section class="banda tono" id="eventos"><div class="dentro">
   <h2>Nuevo: eventos cada semana y cada mes</h2>
   <div class="par primero">
     <img src="/img/tormenta-eventos.webp" srcset="/img/tormenta-eventos-800.webp 800w, /img/tormenta-eventos.webp 1600w" sizes="(max-width:760px) 90vw, 700px" width="1600" height="900" alt="La pantalla de Eventos: el reto de la semana con tres objetivos y la operación del mes, Las Ardenas, con tres de sus cinco fases superadas." loading="lazy">
@@ -97,7 +106,7 @@
     <li><span>Diciembre</span><b>Las Ardenas</b><i>1944</i></li>
   </ol>
 </div></section>
-<section class="banda tono"><div class="dentro">
+<section class="banda"><div class="dentro">
   <h2>Y todo lo demás</h2>
   <div class="lugares">
     <figure><img src="/img/tormenta-fabrica.webp" srcset="/img/tormenta-fabrica-800.webp 800w, /img/tormenta-fabrica.webp 1600w" sizes="(max-width:760px) 90vw, 610px" width="1600" height="900" alt="La fábrica del juego, con un tanque de camuflaje a medio diseñar, la lista de cañones y su ficha técnica." loading="lazy">
